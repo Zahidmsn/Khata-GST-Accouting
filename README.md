@@ -1,3 +1,5 @@
+![Khata](icon.png)
+
 # Khata GST Accounting
 
 Accounting and GST software for small businesses in India: sales, purchases,
