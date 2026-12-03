@@ -17,6 +17,6 @@ https://github.com/Zahidmsn/Khata-GST-Accouting/releases/latest
 4. The first screen shows your Device ID. Send it to us.
 
 ## Licence
-The software needs a licence key. Call or WhatsApp +91-9960745950, pay the
+The software needs a licence key. Call or WhatsApp +91-9273024702, pay the
 plan fee, and we will send your key (30 days, 90 days or 1 year).
 Your data stays on your own computer.
